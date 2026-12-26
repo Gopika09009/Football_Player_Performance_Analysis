@@ -430,6 +430,14 @@ Open the following address in your web browser:
 
 http://127.0.0.1:5000
 
+## 📊 Project Presentation
+
+A professional project presentation covering data cleaning,
+exploratory data analysis, player performance metrics,
+visualizations, key insights and conclusions.
+
+[📥 Download Project Presentation (PPT)](./Football%20Player%20Performance%20Analysis.pptx)
+
 ### Running the Python Analysis
 
 Install the required analytics libraries:
